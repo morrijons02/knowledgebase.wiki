@@ -1,3 +1,51 @@
+## Lecture Topics Covered
+
+- Creeper (PDP-11, TENEX OS)
+- Cyberwarriors and motivations for cyberattacks
+- Malware
+  - Worms
+  - Trojans
+  - Ransomware
+  - Persistence
+  - Command and Control (C2)
+- Malware detection
+  - Signature-based detection
+  - Behavior-based detection
+- Cyber defence
+  - Anticipation
+  - Cyber Domain
+  - Cognitive Domain
+  - Honeypots
+- Computer System Security
+  - Firewalls
+  - Cloud security
+- Computer security response
+  - Prevention
+  - Detection
+  - Response, containment and recovery
+- Security goals
+  - Confidentiality
+  - Integrity
+  - Availability
+- Security design principles
+  - Least Privilege
+  - Fail-Safe Defaults
+  - Defence in Depth
+- Attack Surface Reduction
+- CVE (Common Vulnerabilities and Exposures)
+- Attack Surface Analysis
+  - External surface
+  - Internal surface
+  - Identities and access
+  - Shadow IT and rogue assets
+- The Morris Worm (1988)
+  - Targeted systems
+  - Exploits and propagation
+  - Replication flaw
+- Countdown to Zero Day – Stuxnet
+
+
+
 # Cybersecurity Fundamentals
 
 ## Creeper (PDP-11, TENEX OS)
