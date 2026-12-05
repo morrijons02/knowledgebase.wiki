@@ -29,6 +29,10 @@
   - Hypercalls
   - Key idea
   - Cons
+- Emulation
+  - How it works
+  - Key idea
+  - Cons
 
 ---
 
@@ -149,3 +153,52 @@ Virtualization is a series of technologies that allows dividing physical computi
 
 - Requires modification or special drivers for the guest OS kernel, reducing compatibility.
 - Has largely been superseded by hardware-assisted full virtualization.
+
+## Emulation
+
+### How it works
+- Completely simulates the hardware and instruction set of a different system. The guest code is translated on the fly to run on the host’s native architecture.
+
+### Key Idea
+- Allows software designed for one type of hardware to run on entirely different hardware.
+
+### Cons
+- Very high performance overhead due to constant instruction translation.
+
+
+## Layer of Risk tied to Virtualization
+
+* Virtualization abstracts physical hardware, but introduces new attack vectors.
+* Multiple workloads (VMs/Containers) share a single physical host.
+* A Security breach can have a wider impact than on isolated physical machines.
+* Understanding these risks is crucial for secure infrastructure.
+
+
+## Security Challenges While *Inside* a guest
+
+### VM/Container Escape
+
+Out of guest and on to the host, see [CVE-2024-21626](https://www.cve.org/CVERecord?id=CVE-2024-21626)
+
+### Hypervisor Vulnerabilities
+
+One flaw in the shared layer affects every guest, see [XSA-523](https://xenbits.xen.org/xsa/advisory-523.html)
+
+### Resource Exhaustion
+
+One guest consuming all the resources that should be shared, see [XSA-509](https://xenbits.xen.org/xsa/advisory-509.html)
+
+## Security Challenges While *Outside* a guest
+
+### Management Plane
+
+The console already is the host, see following:
+
+* [CVE-2023-34048](https://www.cve.org/CVERecord?id=CVE-2023-34048): vCenter out-of-bounds write network-reachable, CISA-listed.
+* [CVE-2024-37085](https://www.cve.org/CVERecord?id=CVE-2024-37085): ESXi trusted an AD group, so AD access became host access.
+
+### Insecure Images and Templates
+
+Compromised on deployment, by what the base carried, see following:
+
+* [CVE-2024-3094](https://www.cve.org/CVERecord?id=CVE-2024-3094): the xz backdoor rode in on the upstream tarball; nothing to scan for.
