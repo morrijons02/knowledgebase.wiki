@@ -163,6 +163,46 @@ Attack surface analysis involves mapping out which parts of a system need to be 
 - A coding bug caused it to create excessive copies and repeatedly reinfect machines.
 - This exhausted system resources and resulted in a denial-of-service effect.
 
+## Melissa Email Worm (1999) 
+
+### Attack Vector
+
+- Social Engineering and Software Exploits, Specifically picking the first 50 contacts so its more likely to spread and utilizing a marco in Word documents allowing it to replicate itself via electronic mail, Using a stolen AOL credentials to post an infected document.
+
+### Impact
+
+- Since the volume of emails overloaded servers and spreading like wildfire it took down multiple companies and government institutions, it’s estimated that it costed around 80 million US Dollars of damages.
+
+
+### Exploited Vulnerabilites
+
+- Macro code in word documents to replicate itself and abusing a feature to mass email via outlook.
+
+## Operation Olympic Games (2009)
+
+- An unacknowledged State sponsored attack on Iranian nuclear facilities spearheaded by the United States of America and Israel to disrupt Iran’s nuclear production.
+- Due to an oversight, a bug occurred in the program not realizing its not in the airgapped network it spread to computers around the world causing a scandal within the cyber division within the United States Government
+### Attack Vector
+
+- Utilizing non restrictive usb control in work computers that was supposedly an air gapped network inside the complex to spread the worm to misconfigure nuclear centrifuges to spin just a tad bit faster or slower to derail nuclear refinement.
+
+### Impact
+- Destruction of around 1,000 centrifuges at Natanz (Irans nuclear refinement plant) and spread to around 100,000 computers worldwide
+
+### Exploited Vulnerabilites
+- Four different software zero day exploits were used paired with physical infiltration into the complex.
+
+## Ukrainian Power Grid Hack (2015)
+
+### Attack Vector
+- Social Engineering via Spear-phishing technique through email compromised three energy distribution companies within Ukraine backed by State actors from Russia.
+
+### Impact
+- The Population of Ivano-Frankivsk Oblast (around 230,000 people) were without power for around 1-6 horse during December with freezing temperatures.
+
+### Exploited Vulnerabilites
+- Social Engineering, the hackers used Malicious Microsoft Office attachments to spread the malware through the network
+
 ## Countdown to Zero Day – Stuxnet
 
 - Stuxnet is described as the world's first digital weapon designed to cause physical damage to industrial hardware.
