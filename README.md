@@ -15,7 +15,7 @@ This wiki is our knowledge base for the course. It is written in Markdown and is
 | Section | Page(s) | What it contains |
 |---|---|---|
 | README | [Home](Home), this README | Entry point, table of contents, project overview |
-| Lecture Notes | [Lecture Notes index](Lecture-Notes), then one page per lecture (e.g. [Computer Networks Part 1](Lecture-Notes-Computer-Networks-Part-1), [OSINT](Lecture-Notes-OSINT)) | Key takeaways, tables and diagrams, discussion questions, links to earlier lectures, sources |
+| lecture-notes | [Lecture Notes index](Lecture-Notes), then one page per lecture (e.g. [Computer Networks Part 1](Lecture-Notes-Computer-Networks-Part-1), [OSINT](Lecture-Notes-OSINT)) | Key takeaways, tables and diagrams, discussion questions, links to earlier lectures, sources |
 | Glossary | [Glossary](Glossary) | Terms with definition, context/example, related concepts, source |
 | Online Resource Library | [Online Resource Library](Online-Resource-Library) | Curated links with description, relevance and tags |
 | Tools & Commands | [Tools & Commands](Tools-and-Commands) | Tools and commands by category: scanning, hardening, detection/monitoring, forensics |
