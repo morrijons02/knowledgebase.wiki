@@ -163,9 +163,12 @@ Attack surface analysis involves mapping out which parts of a system need to be 
 - A coding bug caused it to create excessive copies and repeatedly reinfect machines.
 - This exhausted system resources and resulted in a denial-of-service effect.
 
-### Mirai Botnet (2016)
-- **Attack Vector:** Scanned the internet for IoT devices and routers running weak/factory-default credentials, compromising ~100,000+ devices rapidly.
-- **Impact:** Used infected devices as a botnet to launch massive DDoS attacks that disrupted major online platforms.
+## Mirai Botnet (2016)
+
+### Attack Vector
+- Scanned the internet for IoT devices and routers running weak/factory-default credentials, compromising ~100,000+ devices rapidly.
+### Impact
+- Used infected devices as a botnet to launch massive DDoS attacks that disrupted major online platforms.
 
 ## Melissa Email Worm (1999) 
 
