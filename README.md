@@ -2,7 +2,8 @@
 
 | Full name | Student ID | Main contributions |
 |---|---|---|
-| Magnús Orri Jónsson | magnusj24 | 
+| Magnús Orri Jónsson | magnusj24 |
+| Ólafur Jóhann St | olafurs25 | 
 | (Full name 2) | (ID) | 
 
 
