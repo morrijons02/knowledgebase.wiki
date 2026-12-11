@@ -11,7 +11,7 @@
 
 ---
 
-##Deterministic and Probabilistic Software
+## Deterministic and Probabilistic Software
 - **Deterministic**
 - Same or identical inputs produce the same or identical outputs for example mathematical calculations. follows fixed rules: if/then.
 - **Probabilistic**
