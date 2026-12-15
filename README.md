@@ -4,6 +4,7 @@
 |---|---|---|
 | Magnús Orri Jónsson | magnusj24 |
 | Ólafur Jóhann St | olafurs25 | 
+| Einar Berg Viðarsson | einarv23 |
 | (Full name 2) | (ID) | 
 
 
