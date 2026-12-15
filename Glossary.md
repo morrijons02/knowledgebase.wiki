@@ -61,25 +61,38 @@ the glossary
 
 | Term | Definition/Meaning |
 | --- | --- |
-| | |
+| CA | Certificate Authority |
+| MAC | Message Authentication Code |
+| AEAD | Authenticated Encryption with Associated Data - encryption with integrity built in. |
+| PRNG |  Pseudo-Random Number Generator. |
+| CSPRNG | Cryptographically Secure PRNG. |
+| Nonce | A number used once. Signing needs a fresh one every time. |
+
 
 ## Lecture 6
 
 | Term | Definition/Meaning |
 | --- | --- |
-| | |
+| OSINT | Open Source Intelligence |
+| OPSE | Operational Security |
 
 ## Lecture 7
 
 | Term | Definition/Meaning |
 | --- | --- |
-| | |
+| VPN | Virtual Private Networks |
 
 ## Lecture 8
 
 | Term | Definition/Meaning |
 | --- | --- |
-| | |
+| OWASP | Open Web Application Security Project |
+| IDOR | Insecure Direct Object References |
+| XSS | Cross-Site Scripting |
+| SSO | Single Sign-On |
+| ZAP | Zed Attack Proxy |
+| CSRF | Cross-Site Request Forgery |
+| SSRF | Server-Side Request Forgery |
 
 ## Lecture 9
 
